@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tower Stack 3D</string>
+    <string name="title_activity_main">Tower Stack 3D</string>
+    <string name="package_name">com.atiknugraha.towerstack</string>
+    <string name="custom_url_scheme">com.atiknugraha.towerstack</string>
+</resources>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1026" />
+    <title>Tower Stack 3D — Tumpuk Balok</title>
+  </head>
+  <body>
+    <!-- Kanvas WebGL Three.js dipasang ke sini oleh JS -->
+    <div id="game-container"></div>
+
+    <!-- HUD skor -->
+    <div id="hud">
+      <div id="score-label">SKOR</div>
+      <div id="score">0</div>
+      <div id="highscore-wrap">TERBAIK <span id="highscore">0</span></div>
+    </div>
+
+    <!-- Umpan balik "perfect placement" -->
+    <div id="perfect-banner">PERFECT!</div>
+
+    <!-- Petunjuk kontrol (hilang setelah balok pertama jatuh) -->
+    <div id="hint">Klik / Tap layar untuk menjatuhkan balok</div>
+
+    <!-- Overlay Game Over + tombol restart -->
+    <div id="game-over" class="hidden">
+      <h1>GAME OVER</h1>
+
+      <!-- Badge emas: hanya tampil kalau skor memecahkan rekor -->
+      <div id="new-record" class="hidden">🏆 REKOR BARU!</div>
+
+      <div class="score-lines">
+        <p>Skor: <span id="final-score">0</span></p>
+        <p>Tertinggi: <span id="final-highscore">0</span></p>
+      </div>
+      <button id="revive-btn">LANJUT ▶ TONTON IKLAN</button>
+      <button id="restart-btn">MAIN LAGI</button>
+      <button id="privacy-btn">PENGATURAN PRIVASI</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
